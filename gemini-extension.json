@@ -1,0 +1,10 @@
+{
+  "name": "sameink",
+  "version": "1.0.0",
+  "description": "Make websites, graphics and text that match the brand you keep in SameInk.",
+  "mcpServers": {
+    "sameink": {
+      "httpUrl": "https://sameink.logopacker.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sameink",
+  "version": "1.0.0",
+  "description": "Make websites, graphics and text that match the brand you keep in SameInk.",
+  "author": {
+    "name": "LogoPacker",
+    "url": "https://www.logopacker.com"
+  },
+  "homepage": "https://sameink.logopacker.com/welcome",
+  "keywords": [
+    "brand",
+    "branding",
+    "logo",
+    "brand guidelines",
+    "design",
+    "social media",
+    "meta image",
+    "tone of voice"
+  ],
+  "repository": "https://github.com/logopacker/sameink",
+  "license": "MIT"
+}
