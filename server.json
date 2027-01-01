@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.logopacker/sameink",
+  "title": "SameInk",
+  "description": "One brand kit for all your AI apps: logo files, exact colors, fonts, voice and image templates.",
+  "version": "1.0.0",
+  "websiteUrl": "https://sameink.logopacker.com",
+  "repository": { "url": "https://github.com/logopacker/sameink", "source": "github" },
+  "remotes": [{ "type": "streamable-http", "url": "https://sameink.logopacker.com/mcp" }]
+}
